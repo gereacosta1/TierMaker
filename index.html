@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Tier Maker Personalizado</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Tier Maker Personalizado</h1>
+        <p>Crea tu propio tier list. Escribe los elementos que quieras clasificar y arrástralos a la categoría que prefieras.</p>
+
+        <div style="margin-bottom:20px;">
+            <strong>Instrucciones rápidas:</strong>
+            <ul>
+                <li>Agrega los elementos que quieras clasificar.</li>
+                <li>Arrástralos a la categoría que prefieras.</li>
+                <li>¡Puedes cambiar de opinión y moverlos cuando quieras!</li>
+            </ul>
+        </div>
+
+        <div style="margin-bottom:20px;">
+            <strong>Ejemplos de temas populares:</strong>
+            <span style="background:#e0e0e0; border-radius:5px; padding:3px 8px; margin-right:5px;">Películas</span>
+            <span style="background:#e0e0e0; border-radius:5px; padding:3px 8px; margin-right:5px;">Comida</span>
+            <span style="background:#e0e0e0; border-radius:5px; padding:3px 8px; margin-right:5px;">Videojuegos</span>
+            <span style="background:#e0e0e0; border-radius:5px; padding:3px 8px; margin-right:5px;">Deportes</span>
+        </div>
+
+        <form id="addItemForm">
+            <input type="text" id="itemInput" placeholder="Agregar elemento..." required>
+            <button type="submit">Agregar</button>
+        </form>
+
+        <div style="margin-bottom:20px;">
+            <button id="resetBtn" style="background:#d32f2f; color:#fff; border:none; border-radius:5px; padding:7px 15px; cursor:pointer;">Reiniciar Tier List</button>
+        </div>
+
+        <div id="stats" style="margin-bottom:20px; background:#f9f9f9; border-radius:8px; padding:10px;">
+            <strong>Estadísticas:</strong>
+            <div id="statsContent">Crea tu tier list para ver estadísticas.</div>
+        </div>
+
+        <div id="tierList">
+            <div class="tier-row" data-tier="S">
+                <span class="tier-label" style="color: #d32f2f;">S</span>
+                <div class="tier-items" id="tier-S"></div>
+            </div>
+            <div class="tier-row" data-tier="A">
+                <span class="tier-label" style="color: #fbc02d;">A</span>
+                <div class="tier-items" id="tier-A"></div>
+            </div>
+            <div class="tier-row" data-tier="B">
+                <span class="tier-label" style="color: #388e3c;">B</span>
+                <div class="tier-items" id="tier-B"></div>
+            </div>
+            <div class="tier-row" data-tier="C">
+                <span class="tier-label" style="color: #1976d2;">C</span>
+                <div class="tier-items" id="tier-C"></div>
+            </div>
+            <div class="tier-row" data-tier="D">
+                <span class="tier-label" style="color: #616161;">D</span>
+                <div class="tier-items" id="tier-D"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+
+</body>
+</html>
